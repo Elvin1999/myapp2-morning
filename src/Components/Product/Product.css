@@ -1,0 +1,13 @@
+.box{
+    position: relative;
+}
+
+.discount{
+    position: absolute;
+    z-index: 10;
+    color: red;
+    box-shadow: 0 0 2px 2px black;
+    top:5%;
+    right:10px;
+    rotate: 30deg;
+}
